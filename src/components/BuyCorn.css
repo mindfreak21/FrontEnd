@@ -1,0 +1,66 @@
+.buycorn-container {
+  padding: 2rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.buycorn-container h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+.buy-button {
+  display: block;
+  width: 100%;
+  max-width: 200px;
+  margin: 0 auto 2rem;
+  padding: 0.75rem 1.5rem;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.buy-button:hover {
+  background-color: #218838;
+}
+
+.corn-grid {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.corn-grid th,
+.corn-grid td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.corn-grid th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+  color: #555;
+}
+
+.corn-grid tr:last-child td {
+  border-bottom: none;
+}
+
+.corn-description {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.corn-icon {
+  font-size: 1.25rem;
+}
